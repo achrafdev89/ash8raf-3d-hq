@@ -38,9 +38,9 @@ Designed for a small creative and 3D-printing business, the application brings b
 
 ## 🎮 Interactive demo
 
-**Expected GitHub Pages URL:** [achrafdev89.github.io/ash8raf-3d-hq/](https://achrafdev89.github.io/ash8raf-3d-hq/)
+**Live interactive demo:** [achrafdev89.github.io/ash8raf-3d-hq/](https://achrafdev89.github.io/ash8raf-3d-hq/)
 
-> The URL becomes available after the repository owner enables GitHub Pages using the `main` branch and `/docs` folder. See [publishing instructions](GITHUB-PUBLISH.md). A prebuilt static demo is included; no API key or backend deployment is required.
+> Published on GitHub Pages from the `main` branch and `/docs` folder. Explore the interactive demo without an account or API key. See [publishing instructions](GITHUB-PUBLISH.md) to host your own copy.
 
 Try the following:
 
